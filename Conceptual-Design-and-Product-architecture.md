@@ -64,12 +64,12 @@
 |----------|---------|---------|---------|---------|---------|
 |User-Friendly|+|Datum|+|+|+|
 |Cost|-|Datum|-|0|+|
-|Portability|0|Datum|-|--|++|
+|Portability|0|Datum|-|-|++|
 |Durability|-|Datum|++|+|0|
 |Safety|+|Datum|0|-|-|
 |+ Score|15|0|20|14|25|
-|- Score|13|0|12|21|7|
-|Total|2|0|8|-7|18|
+|- Score|13|0|12|14|7|
+|Total|2|0|8|0|18|
 
 
 ### 2.6.3 Justification 
