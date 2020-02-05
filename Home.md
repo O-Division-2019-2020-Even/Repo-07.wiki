@@ -11,4 +11,4 @@
 ### Nityanshu
 
 
-## **under the guidance of Jyoti mam**
+## **Under the guidance of Jyoti Maam**
