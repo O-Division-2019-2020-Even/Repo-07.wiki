@@ -34,7 +34,7 @@
 ## 2.5 Concept Generation
 
 ### 2.5.1  Concept-1
-
+![](https://github.com/O-Division-2019-2020-Even/Repo-07/blob/master/1scanner_20200206_021911.jpg)
 
 ### 2.5.2  Concept-2
 
