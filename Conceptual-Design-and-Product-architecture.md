@@ -65,6 +65,10 @@
 |Portability||||||
 |Durability||||||
 |Safety||||||
+|+ Score||||||
+|- Score||||||
+|Total||||||
+
 
 ### 2.6.3 Justification 
 
@@ -100,9 +104,6 @@
 ||Portability||||
 ||Durability||||
 ||Safety||||
-|+ Score||||
-|- Score||||
-|Total||||
 
 ### 2.6.4 Selected Concept Design
 
