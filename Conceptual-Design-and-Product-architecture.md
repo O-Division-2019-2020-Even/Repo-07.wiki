@@ -2,6 +2,7 @@
 
 ## 2.1 Establishing Functions
 
+
 |Sr.no.|functions|
 |------|---------|
 |1.|Provision to switch on/off|
@@ -9,7 +10,6 @@
 |3.|Sense the obstacle in its path|
 |4.|LED to indicate when the bot is in danger|
 |5.|Dwelling in sand|
-
 ## 2.2 Function Tree
 
 ![](https://github.com/O-Division-2019-2020-Even/Repo-07/blob/master/function.png)
@@ -62,14 +62,14 @@
 
 |Objectives|Concept-1|Concept-2|Concept-3|Concept-4|Concept-5|
 |----------|---------|---------|---------|---------|---------|
-|User-Friendly||||||
-|Cost||||||
-|Portability||||||
-|Durability||||||
-|Safety||||||
-|+ Score||||||
-|- Score||||||
-|Total||||||
+|User-Friendly|+|Datum|+|+|+|
+|Cost|-|Datum|-|0|+|
+|Portability|0|Datum|-|--|++|
+|Durability|-|Datum|++|+|0|
+|Safety|+|Datum|0|-|-|
+|+ Score|15|0|20|14|25|
+|- Score|13|0|12|21|7|
+|Total|2|0|8|-7|18|
 
 
 ### 2.6.3 Justification 
