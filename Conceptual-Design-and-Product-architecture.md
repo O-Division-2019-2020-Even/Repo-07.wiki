@@ -50,11 +50,11 @@
 
 |Sr.no.|Objectives|Weightage|
 |------|----------|---------|
-|1.|User-Friendly||
-|2.|Cost||
-|3.|Portability||
-|4.|Durability||
-|5.|Safety||
+|1.|User-Friendly|8|
+|2.|Cost|7|
+|3.|Portability|5|
+|4.|Durability|6|
+|5.|Safety|7|
 
 ### 2.6.2  Pugh Chart
 
