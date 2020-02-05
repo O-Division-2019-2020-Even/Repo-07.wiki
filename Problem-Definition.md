@@ -1,4 +1,6 @@
-# **NEED STATEMENT:**
+# Problem Definition
+
+## NEED STATEMENT:
 
 **Lizards, snakes, spiders which live in arid sandy areas protect themselves from predators by digging in sand. A insect and reptile museum wishes to mimic this action through a robot.**
 
