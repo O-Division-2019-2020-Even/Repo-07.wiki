@@ -7,7 +7,7 @@
 |1.|Provision to switch on/off|
 |2.|Be able to move|
 |3.|Sense the obstacle in its path|
-|4.|LED to indicate when the Bot is in danger|
+|4.|LED to indicate when the bot is in danger|
 |5.|Dwelling in sand|
 
 ## 2.2 Function Tree
