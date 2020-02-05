@@ -100,6 +100,9 @@
 ||Portability||||
 ||Durability||||
 ||Safety||||
+|+ Score||||
+|- Score||||
+|Total||||
 
 ### 2.6.4 Selected Concept Design
 
