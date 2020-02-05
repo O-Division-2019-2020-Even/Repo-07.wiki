@@ -1,0 +1,105 @@
+#  Conceptual Design and Product architecture
+
+## 2.1 Establishing Functions
+
+|Sr.no.|functions|
+|------|---------|
+|1.|Provision to switch on/off|
+|2.|Be able to move|
+|3.|Sense the obstacle in its path|
+|4.|LED to indicate when the bot is in danger|
+|5.|Dwelling in sand|
+
+## 2.2 Function Tree
+
+## 2.3 Function Clustering
+
+## 2.3.1 Sub-systems Identified
+  
+1.Dwelling Unit
+
+2.Locomotion Unit
+
+3.Sensing Unit
+
+4.Indication unit
+
+## 2.4 Morphological Chart(Establishing Means)
+
+## 2.5 Concept Generation
+
+### 2.5.1  Concept-1
+
+### 2.5.2  Concept-2
+
+### 2.5.3  Concept-3
+
+### 2.5.4  Concept-4
+
+### 2.5.5  Concept-5
+
+
+## 2.6 Concept Selection
+
+### 2.6.1 Weightage to Objectives
+
+|Sr.no.|Objectives|Weightage|
+|------|----------|---------|
+|1.|User-Friendly||
+|2.|Cost||
+|3.|Portability||
+|4.|Durability||
+|5.|Safety||
+
+### 2.6.2  Pugh Chart
+
+|Objectives|Concept-1|Concept-2|Concept-3|Concept-4|Concept-5|
+|----------|---------|---------|---------|---------|---------|
+|User-Friendly||||||
+|Cost||||||
+|Portability||||||
+|Durability||||||
+|Safety||||||
+
+### 2.6.3 Justification 
+
+|Concepts|Objectives|Score Given|Justification|
+|--------|----------|-----------|-------------|
+|CONCEPT-1||||
+||User-Friendly||||
+||Cost||||
+||Portability||||
+||Durability||||
+||Safety||||
+|CONCEPT-2||||
+||User-Friendly||||
+||Cost||||
+||Portability||||
+||Durability||||
+||Safety||||
+|CONCEPT-3||||
+||User-Friendly||||
+||Cost||||
+||Portability||||
+||Durability||||
+||Safety||||
+|CONCEPT-4||||
+||User-Friendly||||
+||Cost||||
+||Portability||||
+||Durability||||
+||Safety||||
+|CONCEPT-5||||
+||User-Friendly||||
+||Cost||||
+||Portability||||
+||Durability||||
+||Safety||||
+
+### 2.6.4 Selected Concept Design
+
+
+
+
+
+
