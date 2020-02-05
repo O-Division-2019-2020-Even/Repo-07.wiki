@@ -26,6 +26,8 @@
 
 ## 2.4 Morphological Chart(Establishing Means)
 
+![](https://serving.photos.photobox.com/107214861096c94e4197fb679c5f55e057c4a1528a9aadbcf24dadfec0be6a7e59439a77.jpg)
+
 ## 2.5 Concept Generation
 
 ### 2.5.1  Concept-1
