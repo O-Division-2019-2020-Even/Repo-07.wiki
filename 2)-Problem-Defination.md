@@ -1,10 +1,10 @@
-NEED STATEMENT:
+# **NEED STATEMENT:**
 
-Lizards, snakes, spiders which live in arid sandy areas protect themselves from predators by digging in sand. A insect and reptile museum wishes to mimic this action through a robot.
+**Lizards, snakes, spiders which live in arid sandy areas protect themselves from predators by digging in sand. A insect and reptile museum wishes to mimic this action through a robot.**
 
-1.1 QUESTION AND ANSWERS
+## 1.1 QUESTION AND ANSWERS
 
-|S. No.|Questions|Answers|Objective/Function/Constraints|
+|Sr. No.|Questions|Answers|Objective/Function/Constraints|
 |------|---------|-------|------------------------------|
 |1|What should the machine do?|It should be able to dig in sand.|Objective|
 |2|Should the machine be automatic?|It should be semi-automatic.|Objective|
