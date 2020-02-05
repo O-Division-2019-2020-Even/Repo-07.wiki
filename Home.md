@@ -5,7 +5,7 @@
 ## Team Members
 
 ### Mushraf
-### shubham
+### Shubham
 ### Satavik
 ### Riteek
 ### Nityanshu
