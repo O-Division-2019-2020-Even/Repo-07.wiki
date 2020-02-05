@@ -34,17 +34,17 @@
 ## 2.5 Concept Generation
 
 ### 2.5.1  Concept-1
-![](https://github.com/O-Division-2019-2020-Even/Repo-07/blob/master/scanner_20200206_021911.jpg)
+
 
 ### 2.5.2  Concept-2
-![](https://github.com/O-Division-2019-2020-Even/Repo-07/blob/master/scanner_20200206_022030.jpg)
 
+![](https://github.com/O-Division-2019-2020-Even/Repo-07/blob/master/2scanner_20200206_022030.jpg)
 ### 2.5.3  Concept-3
-![](https://github.com/O-Division-2019-2020-Even/Repo-07/blob/master/scanner_20200206_022724.jpg)
+![](https://github.com/O-Division-2019-2020-Even/Repo-07/blob/master/3scanner_20200206_022724.jpg)
 ### 2.5.4  Concept-4
-![](https://github.com/O-Division-2019-2020-Even/Repo-07/blob/master/scanner_20200206_022840.jpg)
+![](https://github.com/O-Division-2019-2020-Even/Repo-07/blob/master/4scanner_20200206_022840.jpg)
 ### 2.5.5  Concept-5
-
+![](https://github.com/O-Division-2019-2020-Even/Repo-07/blob/master/scanner_20200206_025416.jpg)
 
 ## 2.6 Concept Selection
 
