@@ -1,6 +1,4 @@
-# Engineering Exploration
 
-## Team 7, 'O' Division
 
 ## **Land Dwelling Bot**
 
