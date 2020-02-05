@@ -4,11 +4,13 @@
 
 ## Team Members
 
-### Mushraf
-### Shubham
-### Satavik
-### Riteek
 ### Nityanshu
+### Riteek
+### Shubham
+### Satvik
+### Mushraf
+
+
 
 
 ## **Under the guidance of Jyoti Maam**
