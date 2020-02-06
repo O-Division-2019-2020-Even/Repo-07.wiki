@@ -12,10 +12,10 @@
 |5.|Dwelling in sand|
 ## 2.2 Function Tree
 
-![](https://github.com/O-Division-2019-2020-Even/Repo-07/blob/master/function.png)
+![](https://github.com/O-Division-2019-2020-Even/Repo-07/blob/master/f.png)
 
 ## 2.3 Function Clustering
-![](https://github.com/O-Division-2019-2020-Even/Repo-07/blob/master/clust.png)
+![](https://github.com/O-Division-2019-2020-Even/Repo-07/blob/master/c.png)
 
 ## 2.3.1 Sub-systems Identified
   
