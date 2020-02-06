@@ -2,18 +2,18 @@
 
 ## NEED STATEMENT:
 
-**Lizards, snakes, spiders which live in arid sandy areas protect themselves from predators by digging in sand. A insect and reptile museum wishes to mimic this action through a robot.**
+**Lizards, snakes, spiders which live in arid sandy areas protect themselves from predators by digging in the sand. An insect and reptile museum wishes to mimic this action through a robot.**
 
 ## 1.1 QUESTION AND ANSWERS
 
 |Sr. No.|Questions|Answers|Objective/Function/Constraints|
 |------|---------|-------|------------------------------|
-|1|What should the machine do?|It should be able to dig in sand.|Objective|
+|1|What should the machine do?|It should be able to dig in the sand.|Objective|
 |2|Should the machine be automatic?|It should be semi-automatic.|Objective|
-|3|What should be the size of the machine?|It should be approximately 1.5 * 1.5 * 1.5 feets.|Constraint|
+|3|What should be the size of the machine?|It should be approximately 1.5 * 1.5 * 1.5 feet.|Constraint|
 |4|What should be the weight of it?|It should not be more than 2 kgs.|Constraint|
 |5|What is the budget for it?|It should not exceed Rs. 4000.|Constraint|
-|6|Should the machine be user friendly?|Yes, it should be user friendly.|Function|
+|6|Should the machine be user-friendly?|Yes, it should be user-friendly.|Function|
 |7|What should be the power source for the machine?|It should be battery driven|Objective|
 |8|Should it be portable?|Yes, it should be portable.|Objective|
 |9|Should it cover itself?|Yes, it should be able to cover itself to some extent.|Function|
@@ -29,14 +29,14 @@
 |3|Weight of the machine|It should be easy and convenient to carry.|
 |4|Materials to be used|Materials used to build must be non-toxic and light weight|
 
-## 1.3 IDENTIFYING CLIENTS'S OBJECTIVES:
+## 1.3 IDENTIFYING CLIENTS' OBJECTIVES:
 
 |Sr. No.|Objectives|
 |-------|----------|
 |1|Semi-Automatic|
 |2|Portable|
 |3|Safe|
-|4|User Friendly|
+|4| User-Friendly |
 
 ## 1.4 IDENTIFY CONSTRAINTS:
 
@@ -57,4 +57,4 @@
 
 ## PROBLEM DEFINITION:
 
-_**Design a semi-automatic ac powered machine that dredges into the sand upon detection of obasctacle which is safe, user friendly, portable and operated wirlessly. Size of the machine should be under 1.5 * 1.5 * 1.5 feets and should be able to dig 10 to 15 cm deep in sand. Budget should not exceed Rs. 4000. The machine should be able to work multiple times and able to sense the obstacles and move accordingly.**_
+_**Design a semi-automatic ac powered machine that dredges into the sand upon detection of obstacles which is safe, user-friendly, portable and operated wirelessly. The size of the machine should be under 1.5 * 1.5 * 1.5 feet and should be able to dig 10 to 15 cm deep in the sand. The budget should not exceed Rs. 4000. The machine should be able to work multiple times and able to sense the obstacles and move accordingly.**_
