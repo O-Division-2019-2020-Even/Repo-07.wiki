@@ -57,4 +57,4 @@
 
 ## PROBLEM DEFINITION:
 
-Design a semi-automatic machine which can dig, is safe, user friendly and portable. Size of the machine should be under 1.5 * 1.5 * 1.5 feets and should be able to dig 10 to 15 cm deep in sand. Budget should not exceed Rs. 4000. The machine should be able to work multiple times and able to sense the obstacles and move accordingly.
+**Design a semi-automatic ac powered machine which can dig, is safe, user friendly, portable and operated wirlessly. Size of the machine should be under 1.5 * 1.5 * 1.5 feets and should be able to dig 10 to 15 cm deep in sand. Budget should not exceed Rs. 4000. The machine should be able to work multiple times and able to sense the obstacles and move accordingly.**
