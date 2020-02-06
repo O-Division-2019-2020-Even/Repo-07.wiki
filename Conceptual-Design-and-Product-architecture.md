@@ -70,43 +70,6 @@
 |+ Score|15|0|20|14|25|
 |- Score|13|0|12|14|7|
 |Total|2|0|8|0|18|
-
-
-### 2.6.3 Justification 
-
-|Concepts|Objectives|Score Given|Justification|
-|--------|----------|-----------|-------------|
-|CONCEPT-1||||
-||User-Friendly||||
-||Cost||||
-||Portability||||
-||Durability||||
-||Safety||||
-|CONCEPT-2||||
-||User-Friendly||||
-||Cost||||
-||Portability||||
-||Durability||||
-||Safety||||
-|CONCEPT-3||||
-||User-Friendly||||
-||Cost||||
-||Portability||||
-||Durability||||
-||Safety||||
-|CONCEPT-4||||
-||User-Friendly||||
-||Cost||||
-||Portability||||
-||Durability||||
-||Safety||||
-|CONCEPT-5||||
-||User-Friendly||||
-||Cost||||
-||Portability||||
-||Durability||||
-||Safety||||
-
 ### 2.6.4 Selected Concept Design
 
 Concept-5
