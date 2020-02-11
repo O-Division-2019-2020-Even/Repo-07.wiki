@@ -57,4 +57,4 @@
 
 ## PROBLEM DEFINITION:
 
-_**Design a semi-automatic (AC) powered machine that dredges into the sand upon detection of obstacles and moves accordingly. The machine should be safe, user-friendly, portable and operated remotely. The size of the machine should be under 1.5 * 1.5 * 1.5 feet and should be able to dig 10 to 15 cm deep in the sand. The budget should not exceed Rs. 4000. The machine should be able to work multiple times.**_
+_**Design a semi-automatic (AC) powered machine that dredges into the sand upon detection of obstacles and moves accordingly. The machine should be safe, user-friendly, portable and operated remotely. The size of the machine should be under 1.5 * 1.5 * 1.5 feet and should be able to dig approximately 5 cm deep in the sand. The budget should not exceed Rs. 4000. The machine should be able to work multiple times.**_
